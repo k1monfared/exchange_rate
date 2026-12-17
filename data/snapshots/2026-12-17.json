@@ -1,22 +1,46 @@
 {
   "date": "2026-12-17",
-  "generated_at": "2026-12-17T01:46:08+03:30",
+  "generated_at": "2026-12-17T22:41:16+03:30",
   "records": [
     {
-      "as_of": "2026-12-16",
+      "as_of": "2026-12-17",
       "buy_rial": null,
       "error": null,
       "kind": "exact",
       "native": {
         "unit": "toman",
-        "value": 287500
+        "value": 286500
       },
       "pair_from": "USD",
       "pair_to": "IRR",
-      "price_rial": 2875000,
+      "price_rial": 2865000,
       "raw": {
         "key": "dollar",
-        "value": 287500
+        "value": 286500
+      },
+      "sell_rial": null,
+      "single_sided": true,
+      "source_id": "nerkhsanj",
+      "source_url": "https://nerkh.jahankhahan.shop/data/live.json",
+      "status": "ok",
+      "value": null,
+      "verify_url": "https://nerkh.jahankhahan.shop/developers/en"
+    },
+    {
+      "as_of": "2026-12-17",
+      "buy_rial": null,
+      "error": null,
+      "kind": "exact",
+      "native": {
+        "unit": "toman",
+        "value": 200340
+      },
+      "pair_from": "CAD",
+      "pair_to": "IRR",
+      "price_rial": 2003400,
+      "raw": {
+        "key": "cad",
+        "value": 200340
       },
       "sell_rial": null,
       "single_sided": true,
@@ -28,46 +52,22 @@
     },
     {
       "as_of": "2026-12-16",
-      "buy_rial": null,
+      "buy_rial": 2893000,
       "error": null,
       "kind": "exact",
       "native": {
-        "unit": "toman",
-        "value": 199780
-      },
-      "pair_from": "CAD",
-      "pair_to": "IRR",
-      "price_rial": 1997800,
-      "raw": {
-        "key": "cad",
-        "value": 199780
-      },
-      "sell_rial": null,
-      "single_sided": true,
-      "source_id": "nerkhsanj",
-      "source_url": "https://nerkh.jahankhahan.shop/data/live.json",
-      "status": "ok",
-      "value": null,
-      "verify_url": "https://nerkh.jahankhahan.shop/developers/en"
-    },
-    {
-      "as_of": "2026-12-15",
-      "buy_rial": 2865000,
-      "error": null,
-      "kind": "exact",
-      "native": {
-        "buy": 286500,
-        "sell": 286700,
+        "buy": 289300,
+        "sell": 289500,
         "unit": "toman"
       },
       "pair_from": "USD",
       "pair_to": "IRR",
       "price_rial": null,
       "raw": {
-        "buy": 286500,
-        "sell": 286700
+        "buy": 289300,
+        "sell": 289500
       },
-      "sell_rial": 2867000,
+      "sell_rial": 2895000,
       "single_sided": false,
       "source_id": "bonbast_archive",
       "source_url": "https://raw.githubusercontent.com/SamadiPour/rial-exchange-rates-archive/data/gregorian_all.min.json",
@@ -76,23 +76,23 @@
       "verify_url": "https://bonbast.com/graph/usd"
     },
     {
-      "as_of": "2026-12-15",
-      "buy_rial": 1988500,
+      "as_of": "2026-12-16",
+      "buy_rial": 2000000,
       "error": null,
       "kind": "exact",
       "native": {
-        "buy": 198850,
-        "sell": 198950,
+        "buy": 200000,
+        "sell": 200100,
         "unit": "toman"
       },
       "pair_from": "CAD",
       "pair_to": "IRR",
       "price_rial": null,
       "raw": {
-        "buy": 198850,
-        "sell": 198950
+        "buy": 200000,
+        "sell": 200100
       },
-      "sell_rial": 1989500,
+      "sell_rial": 2001000,
       "single_sided": false,
       "source_id": "bonbast_archive",
       "source_url": "https://raw.githubusercontent.com/SamadiPour/rial-exchange-rates-archive/data/gregorian_all.min.json",
@@ -120,32 +120,32 @@
     },
     {
       "as_of": "",
-      "buy_rial": 2963300,
+      "buy_rial": 2937200,
       "error": null,
       "kind": "proxy",
       "native": {
-        "buy": "2963300",
-        "sell": "2964140",
+        "buy": "2937200",
+        "sell": "2938790",
         "unit": "rial"
       },
       "pair_from": "USDT",
       "pair_to": "IRR",
       "price_rial": null,
       "raw": {
-        "bestBuy": "2963300",
-        "bestSell": "2964140",
-        "dayChange": "2.18",
-        "dayClose": "2964140",
-        "dayHigh": "2979290",
-        "dayLow": "2900000",
-        "dayOpen": "2901040",
+        "bestBuy": "2937200",
+        "bestSell": "2938790",
+        "dayChange": "-0.88",
+        "dayClose": "2938970",
+        "dayHigh": "2970000",
+        "dayLow": "2930000",
+        "dayOpen": "2965130",
         "isClosed": false,
-        "latest": "2964140",
-        "mark": "2963720",
-        "volumeDst": "5985168267621.300720366",
-        "volumeSrc": "2030383.2409548462"
+        "latest": "2938970",
+        "mark": "2937960",
+        "volumeDst": "4675820994786.686834565",
+        "volumeSrc": "1587625.9900212764"
       },
-      "sell_rial": 2964140,
+      "sell_rial": 2938790,
       "single_sided": false,
       "source_id": "nobitex",
       "source_url": "https://apiv2.nobitex.ir/market/stats?srcCurrency=usdt&dstCurrency=rls",
@@ -173,41 +173,41 @@
     },
     {
       "as_of": "",
-      "buy_rial": 2968940,
+      "buy_rial": 2938470,
       "error": null,
       "kind": "proxy",
       "native": {
-        "buy": "296894.0000000000000000",
-        "sell": "296897.0000000000000000",
+        "buy": "293847.0000000000000000",
+        "sell": "293848.0000000000000000",
         "unit": "toman"
       },
       "pair_from": "USDT",
       "pair_to": "IRR",
       "price_rial": null,
       "raw": {
-        "24h_ch": 2.26,
+        "24h_ch": -0.96,
         "24h_highPrice": "297000.0000000000000000",
-        "24h_lowPrice": "290346.0000000000000000",
-        "24h_quoteVolume": "149706762280.8200000000000000",
-        "24h_tmnVolume": "149706762280.8200000000000000",
-        "24h_volume": "508284.8500000000000000",
-        "7d_ch": -0.48,
-        "7d_volume": "3666849.0000000000000000",
+        "24h_lowPrice": "292616.0000000000000000",
+        "24h_quoteVolume": "138185136443.8900000000000000",
+        "24h_tmnVolume": "138185136443.8900000000000000",
+        "24h_volume": "469725.6500000000000000",
+        "7d_ch": -1.86,
+        "7d_volume": "3622174.7400000000000000",
         "askCount": 50,
-        "askPrice": "296897.0000000000000000",
-        "askVolume": "1623.04",
+        "askPrice": "293848.0000000000000000",
+        "askVolume": "26600.79",
         "bidCount": 50,
-        "bidPrice": "296894.0000000000000000",
-        "bidVolume": "7967.14",
+        "bidPrice": "293847.0000000000000000",
+        "bidVolume": "11852.35",
         "direction": {
-          "BUY": 59,
-          "SELL": 41
+          "BUY": 24,
+          "SELL": 76
         },
-        "lastPrice": "296895.0000000000000000",
-        "lastQty": "296895.0000000000000000",
-        "lastTradeSide": "BUY"
+        "lastPrice": "293848.0000000000000000",
+        "lastQty": "293848.0000000000000000",
+        "lastTradeSide": "SELL"
       },
-      "sell_rial": 2968970,
+      "sell_rial": 2938480,
       "single_sided": false,
       "source_id": "wallex",
       "source_url": "https://api.wallex.ir/v1/markets",
@@ -217,12 +217,12 @@
     },
     {
       "as_of": "",
-      "buy_rial": 2957900,
+      "buy_rial": 2937400,
       "error": null,
       "kind": "proxy",
       "native": {
-        "buy": "295790.0000000000000000",
-        "sell": "296000.0000000000000000",
+        "buy": "293740.0000000000000000",
+        "sell": "293800.0000000000000000",
         "unit": "toman"
       },
       "pair_from": "USDT",
@@ -230,15 +230,15 @@
       "price_rial": null,
       "raw": {
         "best_ask": [
-          "296000.0000000000000000",
-          "3722.42767500"
+          "293800.0000000000000000",
+          "1.76000000"
         ],
         "best_bid": [
-          "295790.0000000000000000",
-          "5891.42575300"
+          "293740.0000000000000000",
+          "1057.81404500"
         ]
       },
-      "sell_rial": 2960000,
+      "sell_rial": 2938000,
       "single_sided": false,
       "source_id": "tabdeal",
       "source_url": "https://api.tabdeal.org/r/api/v1/depth/?symbol=USDTIRT",
@@ -247,19 +247,19 @@
       "verify_url": "https://tabdeal.org/"
     },
     {
-      "as_of": "2026-12-16T20:00:27.000Z",
+      "as_of": "2026-12-17T19:09:34.000Z",
       "buy_rial": null,
       "error": null,
       "kind": "proxy",
       "native": {
         "unit": "toman",
-        "value": "296121"
+        "value": "293097"
       },
       "pair_from": "USDT",
       "pair_to": "IRR",
-      "price_rial": 2961210,
+      "price_rial": 2930970,
       "raw": {
-        "price": "296121"
+        "price": "293097"
       },
       "sell_rial": null,
       "single_sided": true,
@@ -270,26 +270,26 @@
       "verify_url": "https://bitpin.ir/"
     },
     {
-      "as_of": "Wed, 16 Dec 2026 00:02:31 +0000",
+      "as_of": "Thu, 17 Dec 2026 00:02:32 +0000",
       "buy_rial": null,
       "error": null,
       "kind": "exact",
       "native": {
-        "cad_per_usd": 1.442207,
+        "cad_per_usd": 1.446493,
         "unit": "ratio"
       },
       "pair_from": "USD",
       "pair_to": "CAD",
       "price_rial": null,
       "raw": {
-        "CAD": 1.442207
+        "CAD": 1.446493
       },
       "sell_rial": null,
       "single_sided": false,
       "source_id": "globalfx",
       "source_url": "https://open.er-api.com/v6/latest/USD",
       "status": "ok",
-      "value": 0.6933817406239188,
+      "value": 0.691327230757425,
       "verify_url": "https://open.er-api.com/v6/latest/USD"
     },
     {
@@ -373,7 +373,7 @@
     },
     {
       "as_of": "",
-      "buy_rial": 1986539,
+      "buy_rial": 2000010,
       "error": null,
       "formula": "sell: IRR_per_CAD = USD_sell / CAD_per_USD ; buy: IRR_per_CAD = USD_buy / CAD_per_USD",
       "inputs": [
@@ -382,7 +382,7 @@
           "leg": "sell",
           "source_id": "bonbast_archive",
           "unit": "rial",
-          "value": 2867000,
+          "value": 2895000,
           "verify_url": "https://bonbast.com/graph/usd"
         },
         {
@@ -390,14 +390,14 @@
           "leg": "buy",
           "source_id": "bonbast_archive",
           "unit": "rial",
-          "value": 2865000,
+          "value": 2893000,
           "verify_url": "https://bonbast.com/graph/usd"
         },
         {
           "kind": "exact",
           "source_id": "globalfx",
           "unit": "ratio",
-          "value": 1.442207,
+          "value": 1.446493,
           "verify_url": "https://open.er-api.com/v6/latest/USD"
         }
       ],
@@ -407,7 +407,7 @@
       "pair_to": "IRR",
       "price_rial": null,
       "raw": {},
-      "sell_rial": 1987925,
+      "sell_rial": 2001392,
       "single_sided": false,
       "source_id": "cad_estimate",
       "source_url": "",
