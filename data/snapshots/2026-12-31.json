@@ -1,6 +1,6 @@
 {
   "date": "2026-12-31",
-  "generated_at": "2026-12-31T00:20:34+03:30",
+  "generated_at": "2026-12-31T03:21:58+03:30",
   "records": [
     {
       "as_of": "2026-12-30",
@@ -120,32 +120,32 @@
     },
     {
       "as_of": "",
-      "buy_rial": 3017260,
+      "buy_rial": 3021550,
       "error": null,
       "kind": "proxy",
       "native": {
-        "buy": "3017260",
-        "sell": "3017280",
+        "buy": "3021550",
+        "sell": "3023000",
         "unit": "rial"
       },
       "pair_from": "USDT",
       "pair_to": "IRR",
       "price_rial": null,
       "raw": {
-        "bestBuy": "3017260",
-        "bestSell": "3017280",
-        "dayChange": "1.49",
-        "dayClose": "3017280",
+        "bestBuy": "3021550",
+        "bestSell": "3023000",
+        "dayChange": "1.68",
+        "dayClose": "3023000",
         "dayHigh": "3024970",
         "dayLow": "2958000",
         "dayOpen": "2973000",
         "isClosed": false,
-        "latest": "3017280",
-        "mark": "3017270",
-        "volumeDst": "6600913246072.805621843",
-        "volumeSrc": "2207904.0113003138"
+        "latest": "3023000",
+        "mark": "3022270",
+        "volumeDst": "6601867805157.805621843",
+        "volumeSrc": "2208219.6013003138"
       },
-      "sell_rial": 3017280,
+      "sell_rial": 3023000,
       "single_sided": false,
       "source_id": "nobitex",
       "source_url": "https://apiv2.nobitex.ir/market/stats?srcCurrency=usdt&dstCurrency=rls",
@@ -178,7 +178,7 @@
       "kind": "proxy",
       "native": {
         "buy": "300009.0000000000000000",
-        "sell": "300500.0000000000000000",
+        "sell": "300699.0000000000000000",
         "unit": "toman"
       },
       "pair_from": "USDT",
@@ -194,11 +194,11 @@
         "7d_ch": 3.03,
         "7d_volume": "5560310.3800000000000000",
         "askCount": 50,
-        "askPrice": "300500.0000000000000000",
-        "askVolume": "54066.82",
+        "askPrice": "300699.0000000000000000",
+        "askVolume": "53946.42",
         "bidCount": 50,
         "bidPrice": "300009.0000000000000000",
-        "bidVolume": "8699.53",
+        "bidVolume": "10039.73",
         "direction": {
           "BUY": 59,
           "SELL": 41
@@ -207,7 +207,7 @@
         "lastQty": "300009.0000000000000000",
         "lastTradeSide": "SELL"
       },
-      "sell_rial": 3005000,
+      "sell_rial": 3006990,
       "single_sided": false,
       "source_id": "wallex",
       "source_url": "https://api.wallex.ir/v1/markets",
@@ -293,13 +293,13 @@
       "verify_url": "https://open.er-api.com/v6/latest/USD"
     },
     {
-      "as_of": "2026-12-29",
+      "as_of": "2026-12-30",
       "buy_rial": null,
       "error": null,
       "kind": "exact",
       "native": {
         "cad_buy": null,
-        "cad_mid": 1.4394,
+        "cad_mid": 1.4426,
         "cad_sell": null,
         "rate_type": "official daily average",
         "unit": "CAD per USD"
@@ -309,16 +309,16 @@
       "price_rial": null,
       "raw": {
         "FXUSDCAD": {
-          "v": "1.4394"
+          "v": "1.4426"
         },
-        "d": "2026-12-29"
+        "d": "2026-12-30"
       },
       "sell_rial": null,
       "single_sided": true,
       "source_id": "boc",
       "source_url": "https://www.bankofcanada.ca/valet/observations/FXUSDCAD/json?recent=5",
       "status": "ok",
-      "value": 0.6947339169098236,
+      "value": 0.6931928462498267,
       "verify_url": "https://www.bankofcanada.ca/rates/exchange/daily-exchange-rates/"
     },
     {
